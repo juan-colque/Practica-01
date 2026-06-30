@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Logic Gates Universe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div id="progressBar"></div>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                LOGIC GATES UNIVERSE
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#hall">Gates</a></li>
+                <li><a href="#simulator">Simulator</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>LOGIC GATES UNIVERSE</h1>
+
+            <p>
+                Explore the digital foundations of modern technology
+            </p>
+
+            <a href="#intro" class="btn">
+                Start Exploration
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section id="intro" class="intro">
+
+        <h2>What Are Logic Gates?</h2>
+
+        <p>
+            Logic gates are the fundamental building blocks of digital electronics.
+            They process binary signals and make decisions based on Boolean logic.
+            Every computer, smartphone, calculator and modern electronic system
+            relies on logic gates to operate.
+        </p>
+
+    </section>
+
+    <!-- LOGIC GATE HALL -->
+<!-- AND GATE -->
+
+<section id="and-gate" class="gate-section">
+
+    <div class="gate-container">
+
+        <h2>AND Gate</h2>
+
+        <p class="gate-definition">
+
+            The AND gate is one of the most fundamental logic gates in digital
+            electronics. It produces an output of 1 only when ALL inputs are 1.
+            If any input is 0, the output becomes 0.
+
+        </p>
+
+        <div class="truth-table">
+
+            <table>
+
+                <tr>
+                    <th>A</th>
+                    <th>B</th>
+                    <th>Output</th>
+                </tr>
+
+                <tr>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>0</td>
+                </tr>
+
+                <tr>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>0</td>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>0</td>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="equation">
+
+            Boolean Expression:
+
+            <span>Y = A · B</span>
+
+        </div>
+
+        <div class="real-example">
+
+            <h3>Real Life Example</h3>
+
+            <p>
+
+                Imagine a vault protected by two keys.
+                The vault only opens if BOTH keys are inserted.
+                If one key is missing, the vault remains locked.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+    <section id="hall" class="hall">
+
+        <h2>Logic Gate Hall</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>AND Gate</h3>
+                <p>Outputs 1 only if all inputs are 1.</p>
+            </div>
+
+            <div class="card">
+                <h3>OR Gate</h3>
+                <p>Outputs 1 if at least one input is 1.</p>
+            </div>
+
+            <div class="card">
+                <h3>NOT Gate</h3>
+                <p>Inverts the input signal.</p>
+            </div>
+
+            <div class="card">
+                <h3>NAND Gate</h3>
+                <p>Negation of AND.</p>
+            </div>
+
+            <div class="card">
+                <h3>NOR Gate</h3>
+                <p>Negation of OR.</p>
+            </div>
+
+            <div class="card">
+                <h3>XOR Gate</h3>
+                <p>Outputs 1 when inputs are different.</p>
+            </div>
+
+            <div class="card">
+                <h3>XNOR Gate</h3>
+                <p>Outputs 1 when inputs are equal.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SIMULATOR -->
+
+    <section id="simulator" class="simulator">
+
+        <h2>Interactive Simulator</h2>
+
+        <div class="simulator-box">
+
+            <select id="gateSelect">
+
+                <option>AND</option>
+                <option>OR</option>
+                <option>NOT</option>
+                <option>NAND</option>
+                <option>NOR</option>
+                <option>XOR</option>
+                <option>XNOR</option>
+
+            </select>
+
+            <button id="inputA">A = 0</button>
+            <button id="inputB">B = 0</button>
+
+            <h3 id="output">
+                OUTPUT = 0
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section id="quiz" class="quiz">
+
+        <h2>Logic Gate Quiz</h2>
+
+        <div class="quiz-box">
+
+            <h3>
+                Which gate outputs 1 only when both inputs are 1?
+            </h3>
+
+            <button>OR</button>
+            <button>XOR</button>
+            <button>AND</button>
+            <button>NOR</button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Logic Gates Universe</h3>
+
+        <p>
+            Digital Electronics Educational Project
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
